@@ -1,0 +1,16 @@
+node_modules/
+
+# Generated workbooks
+output/*
+!output/.gitkeep
+
+# Your requirement docs. Ignored by default — these are usually client or
+# internal specs that should not be pushed. Delete these two lines if your
+# team wants them version-controlled alongside the tool.
+documents/*
+!documents/.gitkeep
+
+.env
+.env.local
+*.log
+.DS_Store

@@ -1,0 +1,26 @@
+{
+  "name": "qa-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Reads requirement docs from any folder and generates QA test cases into an Excel workbook using Claude.",
+  "type": "module",
+  "bin": {
+    "qa-agent": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "example": "node src/index.js examples"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0",
+    "dotenv": "^17.0.0",
+    "exceljs": "^4.4.0",
+    "mammoth": "^1.12.1",
+    "turndown": "^7.2.4",
+    "turndown-plugin-gfm": "^1.0.2",
+    "unpdf": "^1.8.1"
+  }
+}

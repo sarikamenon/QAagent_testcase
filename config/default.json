@@ -1,0 +1,37 @@
+{
+  "model": "claude-opus-5",
+  "maxTokens": 64000,
+  "effort": "high",
+  "mode": "combined",
+  "defaultInput": "documents",
+  "inputExtensions": [".md", ".txt", ".docx", ".pdf", ".png", ".jpg", ".jpeg", ".gif", ".webp"],
+  "pdfMode": "native",
+  "concurrency": 3,
+  "outputDir": "output",
+  "outputFileName": "test-cases.xlsx",
+  "sheetName": "Test Cases",
+  "coverage": {
+    "minCasesPerRequirement": 8,
+    "includeAccessibility": false,
+    "focus": ""
+  },
+  "columns": [
+    { "key": "testCaseId", "header": "Test Case ID", "width": 16 },
+    { "key": "requirementId", "header": "Requirement ID", "width": 18 },
+    { "key": "requirementDescription", "header": "Requirement", "width": 44 },
+    { "key": "feature", "header": "Feature", "width": 22 },
+    { "key": "module", "header": "Module", "width": 20 },
+    { "key": "scenario", "header": "Scenario", "width": 38 },
+    { "key": "testCase", "header": "Test Case", "width": 52 },
+    { "key": "preconditions", "header": "Preconditions", "width": 34 },
+    { "key": "testData", "header": "Test Data", "width": 30 },
+    { "key": "steps", "header": "Steps", "width": 52 },
+    { "key": "expectedResult", "header": "Expected Result", "width": 48 },
+    { "key": "priority", "header": "Priority", "width": 10 },
+    { "key": "testType", "header": "Test Type", "width": 24 },
+    { "key": "role", "header": "Role", "width": 16 },
+    { "key": "basis", "header": "Basis", "width": 20 },
+    { "key": "automationCandidate", "header": "Automation Candidate", "width": 20 },
+    { "key": "source", "header": "Source", "width": 26 }
+  ]
+}
